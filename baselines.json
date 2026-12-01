@@ -2132,7 +2132,7 @@
     "functionName": "ActiveDurationTextCustomSeparatorPreview",
     "module": "health:composables",
     "renderBasename": "ActiveDurationTextCustomSeparatorPreview-aa73e1a7.png",
-    "sha256": "604c832cb478bb30b23408ca964a799d0eeb587ed85fce4da86ca77bf1d87b26",
+    "sha256": "9404d82edafd174ff9c884fa3b99755792e79732ff2c94fe4b589d66cc099005",
     "sourceFile": "src/main/java/com/google/android/horologist/health/composables/ActiveDurationText.kt"
   },
   "health:composables/com.google.android.horologist.health.composables.ActiveDurationTextKt.ActiveDurationTextPreview": {
@@ -2140,7 +2140,7 @@
     "functionName": "ActiveDurationTextPreview",
     "module": "health:composables",
     "renderBasename": "ActiveDurationTextPreview-60a6e2dd.gif",
-    "sha256": "8399652fb51399fdd9dbe566d25cbe2270c72a6dead37ecd205d050d48573833",
+    "sha256": "99bdcb3dfe6e54b861267ec1bba0cae90ef24cbe189b6171c24f4f43a651dd5b",
     "sourceFile": "src/main/java/com/google/android/horologist/health/composables/ActiveDurationText.kt"
   },
   "health:composables/com.google.android.horologist.health.composables.components.MetricDisplayPreviewKt.MetricDisplayPreview": {

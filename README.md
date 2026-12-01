@@ -3,7 +3,7 @@
 Auto-generated from `main`. Browse inline or compare against PR branches.
 
 > [!WARNING]
-> 1 preview(s) failed to render in the latest update (1 with no prior baseline to retain). See **Render Failures** below.
+> 2 preview(s) failed to render in the latest update (1 retained from the prior baseline; 1 with no prior baseline to retain). See **Render Failures** below.
 
 ## Render Failures
 
@@ -11,6 +11,7 @@ The render task completed but no PNG was produced for these previews. Entries wi
 
 | Preview | Module | Function | Source | Baseline |
 |---------|--------|----------|--------|----------|
+| `auth:composables/com.google.android.horologist.auth.composables.chips.AccountChipPreviewKt.AccountChipPreview` | auth:composables | `AccountChipPreview` | `src/debug/java/com/google/android/horologist/auth/composables/chips/AccountChipPreview.kt` | retained |
 | `sample/com.google.android.horologist.ambient.AmbientAwareActivityKt.WearAppPreview_Devices - Large Round` | sample | `WearAppPreview` | `src/main/java/com/google/android/horologist/ambient/AmbientAwareActivity.kt` | none |
 
 ## ai:sample:wear-gemini
@@ -55,7 +56,6 @@ The render task completed but no PNG was produced for these previews. Entries wi
 
 | Preview | Image |
 |---------|-------|
-| `AccountChipPreview` | <img src="https://raw.githubusercontent.com/renovate-bot/google-_-horologist/compose-preview/main/renders/auth:composables/AccountChipPreview-195eede5.png" width="150" /> |
 | `AccountChipPreviewNoAvatar` | <img src="https://raw.githubusercontent.com/renovate-bot/google-_-horologist/compose-preview/main/renders/auth:composables/AccountChipPreviewNoAvatar-56db0d39.png" width="150" /> |
 | `CreateAccountChipPreview` | <img src="https://raw.githubusercontent.com/renovate-bot/google-_-horologist/compose-preview/main/renders/auth:composables/CreateAccountChipPreview-920158cd.png" width="150" /> |
 | `CreateAccountChipPreviewLargeIconSpace` | <img src="https://raw.githubusercontent.com/renovate-bot/google-_-horologist/compose-preview/main/renders/auth:composables/CreateAccountChipPreviewLargeIconSpace-69cf24d6.png" width="150" /> |
