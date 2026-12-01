@@ -532,7 +532,7 @@
     "functionName": "GoogleSignInPromptSampleScreenPreview",
     "module": "auth:sample:wear",
     "renderBasename": "GoogleSignInPromptSampleScreenPreview_Devices_Large_Round-15cfe58f.png",
-    "sha256": "69b9cfc99dd9faf345d6643374dfb58439e034a018df582426715323803036ed",
+    "sha256": "6328df5b1397d26997aa6e5fe9190e1e0fa48f459fb887aa12e4ee43d3f579bc",
     "sourceFile": "src/main/java/com/google/android/horologist/auth/sample/screens/googlesignin/prompt/GoogleSignInPromptSampleScreen.kt"
   },
   "auth:sample:wear/com.google.android.horologist.auth.sample.screens.googlesignin.prompt.GoogleSignInPromptSampleScreenKt.GoogleSignInPromptSampleScreenPreview_Devices - Small Round": {
