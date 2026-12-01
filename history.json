@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "3b213c32ad041dd69717e6a6d64c7390f70d6418",
+    "generatedFrom": "be0db2abc81f84768f14f31b158982162a42742b",
     "previews": {
         "ai:sample:wear-gemini/com.google.android.horologist.ai.sample.wear.gemini.activity.WearAppKt.DefaultPreview_Devices - Small Round": {
             "path": "renders/ai:sample:wear-gemini/DefaultPreview_Devices_Small_Round-1732729b.png",
@@ -7386,6 +7386,13 @@
             "path": "renders/health:composables/ActiveDurationTextCustomSeparatorPreview-aa73e1a7.png",
             "versions": [
                 {
+                    "blob": "8df010df45b279cd3e09f072d08b333b7e0dae99",
+                    "commit": "be0db2abc81f84768f14f31b158982162a42742b",
+                    "date": "2026-12-01T11:53:30Z",
+                    "sourceSha": "dc7abb20",
+                    "commits": 1
+                },
+                {
                     "blob": "bda83042f32007648e6b146829f86c338d97e0bf",
                     "commit": "3b213c32ad041dd69717e6a6d64c7390f70d6418",
                     "date": "2026-11-21T18:00:58Z",
@@ -7435,13 +7442,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 7,
+            "observations": 8,
             "unstable": false,
             "flapCount": 0
         },
         "health:composables/com.google.android.horologist.health.composables.ActiveDurationTextKt.ActiveDurationTextPreview": {
             "path": "renders/health:composables/ActiveDurationTextPreview-60a6e2dd.gif",
             "versions": [
+                {
+                    "blob": "4e3b176d1a910e7a211d1bde98ee6ca86effb6c7",
+                    "commit": "be0db2abc81f84768f14f31b158982162a42742b",
+                    "date": "2026-12-01T11:53:30Z",
+                    "sourceSha": "dc7abb20",
+                    "commits": 1
+                },
                 {
                     "blob": "f818f0b168ebf26c03a40b8ae8ad13d4de20d348",
                     "commit": "3b213c32ad041dd69717e6a6d64c7390f70d6418",
@@ -7549,7 +7563,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 27,
+            "observations": 28,
             "unstable": true,
             "flapCount": 13
         },
