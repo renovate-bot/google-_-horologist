@@ -4396,7 +4396,7 @@
     "functionName": "AnimatedAllStylesComparisonPreview",
     "module": "sample",
     "renderBasename": "AnimatedAllStylesComparisonPreview_All_4_Animation_Styles_Comparison-6e297f54.gif",
-    "sha256": "0415c2810cd048a507fea0d7d6869abede61fa75a47f16f623aa7bae3b0f1d57",
+    "sha256": "9d840368f3484f6debc6e19a6bab44bd68a8f98dbc6a807d7fe1dc0f44b403bd",
     "sourceFile": "src/debug/java/com/google/android/horologist/remotecompose/composables/RemoteAnimatedCounterPreviews.kt"
   },
   "sample/com.google.android.horologist.remotecompose.composables.RemoteAnimatedCounterPreviewsKt.AnimatedRandomizeCounterCascadePreview_Randomize Button + Counter (Staggered Cascade)": {
