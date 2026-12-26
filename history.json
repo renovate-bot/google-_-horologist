@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "a55d71f60da442bbc41a551bb272b76cbb015987",
+    "generatedFrom": "22edcd05070dc2e83c2e14b4619ba7dd6badb47c",
     "previews": {
         "ai:sample:wear-gemini/com.google.android.horologist.ai.sample.wear.gemini.activity.WearAppKt.DefaultPreview_Devices - Small Round": {
             "path": "renders/ai:sample:wear-gemini/DefaultPreview_Devices_Small_Round-1732729b.png",
@@ -1969,6 +1969,15 @@
             "path": "renders/auth:sample:wear/GoogleSignInPromptSampleScreenPreview_Devices_Large_Round-15cfe58f.png",
             "versions": [
                 {
+                    "blob": "2b23cc369b2f813b9c7da4e4ae1daa018bbe83ab",
+                    "commit": "22edcd05070dc2e83c2e14b4619ba7dd6badb47c",
+                    "date": "2026-12-26T10:01:57Z",
+                    "sourceSha": "a2cd78a6",
+                    "sinceCommit": "d1e2f7d9b9efea04b7fb2a793f98074d84e14bd2",
+                    "commits": 3,
+                    "occurrences": 3
+                },
+                {
                     "blob": "ecf74d7ac2f426e4ee6d7c1861e7de22d882fb19",
                     "commit": "a55d71f60da442bbc41a551bb272b76cbb015987",
                     "date": "2026-12-20T21:18:24Z",
@@ -1976,15 +1985,6 @@
                     "sinceCommit": "17370adcd254dd7fcc6dafc841f67996f7cfbe2f",
                     "commits": 9,
                     "occurrences": 9
-                },
-                {
-                    "blob": "2b23cc369b2f813b9c7da4e4ae1daa018bbe83ab",
-                    "commit": "18a99594d6d5e2882ae5dc5477057c0d3356eae5",
-                    "date": "2026-12-18T06:49:14Z",
-                    "sourceSha": "09f47d67",
-                    "sinceCommit": "d1e2f7d9b9efea04b7fb2a793f98074d84e14bd2",
-                    "commits": 2,
-                    "occurrences": 2
                 },
                 {
                     "blob": "82118fcd7d0587f9cf02f82b8f7907f5a5d34753",
@@ -2003,9 +2003,9 @@
                     "occurrences": 5
                 }
             ],
-            "observations": 17,
+            "observations": 18,
             "unstable": true,
-            "flapCount": 13
+            "flapCount": 14
         },
         "auth:sample:wear/com.google.android.horologist.auth.sample.screens.googlesignin.prompt.GoogleSignInPromptSampleScreenKt.GoogleSignInPromptSampleScreenPreview_Devices - Small Round": {
             "path": "renders/auth:sample:wear/GoogleSignInPromptSampleScreenPreview_Devices_Small_Round-eaddcb5b.png",
